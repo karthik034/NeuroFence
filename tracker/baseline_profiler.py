@@ -1,6 +1,6 @@
 ﻿import json
 from pathlib import Path
-from typing import Dict, List
+from typing import Dict, List, Union
 import torch
 
 
@@ -56,7 +56,7 @@ class BaselineProfiler:
             }
         return findings
 
-    def save_baseline(self, output_path: str | Path) -> None:
+    def save_baseline(self, output_path: Union[str, Path]) -> None:
         """Persist fitted baseline stats as JSON for offline forensic reuse."""
         payload = {
             layer: {
