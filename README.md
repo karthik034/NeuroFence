@@ -9,3 +9,5 @@ Offline forensic scanner to detect sleeper-agent backdoors and dormant neuron ac
 - **Forensic Desktop App (desktop_ui/):** Offline PyQt6 desktop interface with neuron activation heatmaps and PDF security reports.
 
 - **Week 2 Completed:** End-to-end PyQt6 dashboard, synthetic checkpoint verification, and ReportLab PDF audit export.
+
+- **Final Milestone:** Demo video recorded, PDF audit report verified, and Week 2 write-up completed.
